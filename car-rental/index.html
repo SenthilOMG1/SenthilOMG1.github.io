@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coin de Mire Car Hire, Grand Baie</title>
+<meta name="description" content="Small cars to hire in Grand Baie, delivered to your hotel or the airport. From Rs 1,200 a day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c2226;
+    --lagoon: #0b7a7e;
+    --lagoon-dark: #075a5d;
+    --line: #d9dfe0;
+    --pale: #f1f4f4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Barlow, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  a { color: var(--lagoon-dark); }
+  img { display: block; max-width: 100%; }
+  h1, h2, .name { font-family: "Barlow Semi Condensed", Arial Narrow, sans-serif; }
+
+  .strip {
+    background: var(--ink);
+    color: #dfe6e7;
+    font-size: 14px;
+    padding: 7px 24px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .strip a { color: #fff; font-weight: 600; }
+
+  header { padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+  .name { font-size: 28px; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -0.2px; }
+  .name span { color: var(--lagoon); }
+  header nav a { margin-left: 20px; color: var(--ink); font-weight: 500; text-decoration: none; }
+  header nav a:hover { text-decoration: underline; }
+
+  .view img { width: 100%; height: 470px; object-fit: cover; object-position: center 60%; }
+  .view p { margin: 0; padding: 6px 24px 0; font-size: 13px; color: #5f6a6e; }
+
+  .intro { max-width: 1120px; margin: 0 auto; padding: 34px 24px 10px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
+  h1 { font-size: 42px; line-height: 1.08; margin: 0; }
+  .intro p { margin: 0 0 14px; }
+  .go {
+    display: inline-block;
+    background: var(--lagoon);
+    color: #fff;
+    padding: 11px 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 3px;
+    margin-right: 14px;
+  }
+  .go:hover { background: var(--lagoon-dark); }
+
+  section { max-width: 1120px; margin: 0 auto; padding: 46px 24px; }
+  h2 { font-size: 30px; margin: 0 0 14px; }
+
+  .fleet { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .fleet th { text-align: left; font-weight: 600; font-size: 14px; color: #5f6a6e; padding: 8px 10px; border-bottom: 2px solid var(--ink); }
+  .fleet td { padding: 11px 10px; border-bottom: 1px solid var(--line); }
+  .fleet td.money { white-space: nowrap; }
+  .fleet tr:nth-child(even) td { background: var(--pale); }
+  .fleet td:first-child { font-weight: 600; }
+  .fleet .pick { background: none; border: 1px solid var(--lagoon); color: var(--lagoon-dark); padding: 5px 10px; font: inherit; font-size: 14px; font-weight: 600; border-radius: 3px; cursor: pointer; }
+  .fleet .pick:hover { background: var(--lagoon); color: #fff; }
+  .note { font-size: 14px; color: #5f6a6e; margin-top: 10px; }
+
+  .terms { display: grid; grid-template-columns: 1fr 1fr; gap: 0; max-width: none; padding: 0; background: var(--pale); }
+  .terms img { width: 100%; height: 100%; object-fit: cover; object-position: 35% 60%; }
+  .terms .txt { padding: 40px 44px; max-width: 560px; }
+  .terms ul { margin: 0 0 22px; padding-left: 20px; }
+  .terms li { margin-bottom: 5px; }
+  .terms h3 { margin: 0 0 8px; font-size: 18px; }
+
+  form { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 10px; }
+  form .wide { grid-column: span 2; }
+  label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  input, select { width: 100%; font: inherit; padding: 9px 10px; border: 1px solid #aeb8ba; border-radius: 3px; background: #fff; }
+  .estimate { grid-column: 1 / -1; margin: 4px 0 0; font-size: 16px; }
+  button.send { grid-column: 1 / -1; justify-self: start; font: inherit; font-weight: 600; background: var(--lagoon); color: #fff; border: 0; border-radius: 3px; padding: 11px 18px; cursor: pointer; }
+
+  details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 8px 0 2px; }
+
+  footer { background: var(--ink); color: #b9c3c5; font-size: 13px; padding: 24px; }
+  footer a { color: #fff; }
+
+  @media (max-width: 860px) {
+    .strip { flex-direction: column; gap: 2px; padding: 7px 16px; }
+    header { padding: 12px 16px; flex-wrap: wrap; }
+    header nav a { margin: 0 14px 0 0; }
+    .view img { height: 260px; }
+    .intro { grid-template-columns: 1fr; gap: 14px; padding: 24px 16px 0; }
+    h1 { font-size: 32px; }
+    section { padding: 36px 16px; }
+    .fleet-wrap { overflow-x: auto; }
+    .fleet { min-width: 620px; }
+    .terms { grid-template-columns: 1fr; }
+    .terms img { height: 240px; }
+    .terms .txt { padding: 28px 16px; }
+    form { grid-template-columns: 1fr 1fr; }
+    form .wide { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <span>Open every day, 7am to 8pm. We deliver from Trou aux Biches to Cap Malheureux.</span>
+  <a href="#quote">WhatsApp us for a price</a>
+</div>
+
+<header>
+  <a class="name" href="#">Coin de Mire <span>Car Hire</span></a>
+  <nav>
+    <a href="#cars">Cars and prices</a>
+    <a href="#terms">What's included</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<div class="view">
+  <img src="https://images.unsplash.com/photo-1576066626712-09fe5f4cbae0?w=1800&h=900&fit=crop&q=80&auto=format" alt="Coin de Mire island seen from the beach at Bain Boeuf">
+  <p>Coin de Mire from Bain Boeuf beach, ten minutes from our office.</p>
+</div>
+
+<div class="intro">
+  <h1>Small cars for the north of the island, from Rs 1,200 a day.</h1>
+  <div>
+    <p>We're a family business in Grand Baie with 14 cars. We bring the car to your hotel or to the airport, and collect it from you when you leave.</p>
+    <a class="go" href="#quote">Ask for a price</a>
+    <a href="#cars">See the cars</a>
+  </div>
+</div>
+
+<section id="cars">
+  <h2>Cars and prices</h2>
+  <div class="fleet-wrap">
+  <table class="fleet">
+    <thead>
+      <tr><th>Car</th><th>Seats</th><th>Gearbox</th><th>1 to 6 days</th><th>7 days or more</th><th></th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Suzuki Alto</td><td>4</td><td>Manual</td><td class="money">Rs 1,200 a day</td><td class="money">Rs 1,050 a day</td><td><button class="pick" data-car="Suzuki Alto">Choose</button></td></tr>
+      <tr><td>Kia Picanto</td><td>4</td><td>Automatic</td><td class="money">Rs 1,500 a day</td><td class="money">Rs 1,300 a day</td><td><button class="pick" data-car="Kia Picanto">Choose</button></td></tr>
+      <tr><td>Toyota Yaris</td><td>5</td><td>Automatic</td><td class="money">Rs 1,700 a day</td><td class="money">Rs 1,500 a day</td><td><button class="pick" data-car="Toyota Yaris">Choose</button></td></tr>
+      <tr><td>Hyundai Creta</td><td>5</td><td>Automatic</td><td class="money">Rs 2,300 a day</td><td class="money">Rs 2,000 a day</td><td><button class="pick" data-car="Hyundai Creta">Choose</button></td></tr>
+      <tr><td>Toyota Hiace van</td><td>12</td><td>Manual</td><td class="money">Rs 3,500 a day</td><td class="money">Rs 3,100 a day</td><td><button class="pick" data-car="Toyota Hiace van">Choose</button></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">All cars have air conditioning. Prices are the same all year except 20 December to 5 January, when they go up by Rs 300 a day.</p>
+</section>
+
+<section id="terms" class="terms">
+  <img src="https://images.unsplash.com/photo-1698771007018-371b0320ac17?w=1200&h=900&fit=crop&q=80&auto=format" alt="An old white saloon parked under coconut palms">
+  <div class="txt">
+    <h2>What's included</h2>
+    <ul>
+      <li>Unlimited kilometres</li>
+      <li>Basic insurance, with Rs 15,000 excess</li>
+      <li>A second driver at no extra cost</li>
+      <li>Delivery anywhere in Grand Baie, Pereybère and Trou aux Biches</li>
+    </ul>
+    <h3>Extras</h3>
+    <ul>
+      <li>Airport delivery or collection: Rs 800 each way</li>
+      <li>Child seat or booster: Rs 100 a day</li>
+      <li>Full insurance with no excess: Rs 350 a day</li>
+    </ul>
+    <h3>What you need</h3>
+    <ul>
+      <li>A driving licence you've held for at least a year</li>
+      <li>Your passport or ID card</li>
+      <li>A Rs 10,000 deposit, cash or card, given back when the car comes back</li>
+    </ul>
+  </div>
+</section>
+
+<section id="quote">
+  <h2>Ask for a price</h2>
+  <p>Fill this in and it opens WhatsApp with your request written out. We usually reply within the hour during opening times.</p>
+  <form id="quoteform">
+    <div class="wide">
+      <label for="car">Car</label>
+      <select id="car">
+        <option>Suzuki Alto</option>
+        <option>Kia Picanto</option>
+        <option>Toyota Yaris</option>
+        <option>Hyundai Creta</option>
+        <option>Toyota Hiace van</option>
+        <option>Not sure yet</option>
+      </select>
+    </div>
+    <div class="wide">
+      <label for="where">Where should we bring it?</label>
+      <input id="where" type="text" placeholder="Hotel name, or the airport">
+    </div>
+    <div>
+      <label for="from">From</label>
+      <input id="from" type="date">
+    </div>
+    <div>
+      <label for="to">Until</label>
+      <input id="to" type="date">
+    </div>
+    <div class="wide">
+      <label for="who">Your name</label>
+      <input id="who" type="text" autocomplete="name">
+    </div>
+    <p class="estimate" id="estimate"></p>
+    <button class="send" type="submit">Send on WhatsApp</button>
+  </form>
+</section>
+
+<section id="questions">
+  <h2>Questions people ask</h2>
+  <details>
+    <summary>Can I drive with my licence from home?</summary>
+    <p>Yes, if it's in English or French. Otherwise bring an international driving permit with it.</p>
+  </details>
+  <details>
+    <summary>Which side of the road?</summary>
+    <p>The left, as in the UK. We'll go through the car with you when we hand it over.</p>
+  </details>
+  <details>
+    <summary>What if I land late at night?</summary>
+    <p>Tell us your flight number. We meet flights until midnight, and the airport price doesn't change.</p>
+  </details>
+  <details>
+    <summary>Do I need to bring it back full?</summary>
+    <p>Bring it back with the same amount of fuel it had when you got it. We note it on the form together.</p>
+  </details>
+</section>
+
+<footer>
+  This is a sample site made by Senthil. Coin de Mire Car Hire and its prices are made up.
+  Photos by Dan DY and Sreekesh S S on <a href="https://unsplash.com">Unsplash</a>.
+</footer>
+
+<script>
+  var prices = {
+    "Suzuki Alto": [1200, 1050],
+    "Kia Picanto": [1500, 1300],
+    "Toyota Yaris": [1700, 1500],
+    "Hyundai Creta": [2300, 2000],
+    "Toyota Hiace van": [3500, 3100]
+  };
+  var car = document.getElementById("car");
+  var from = document.getElementById("from");
+  var to = document.getElementById("to");
+  var estimate = document.getElementById("estimate");
+
+  function days() {
+    if (!from.value || !to.value) return 0;
+    var n = Math.round((new Date(to.value) - new Date(from.value)) / 86400000);
+    return n > 0 ? n : 0;
+  }
+  function update() {
+    var n = days();
+    var p = prices[car.value];
+    if (!n || !p) { estimate.textContent = ""; return; }
+    var rate = n >= 7 ? p[1] : p[0];
+    estimate.textContent = n + (n === 1 ? " day" : " days") + " at Rs " + rate.toLocaleString("en-US") +
+      " comes to about Rs " + (n * rate).toLocaleString("en-US") + ", before any extras.";
+  }
+  [car, from, to].forEach(function (el) { el.addEventListener("change", update); });
+
+  document.querySelectorAll(".pick").forEach(function (b) {
+    b.addEventListener("click", function () {
+      car.value = b.getAttribute("data-car");
+      update();
+      document.getElementById("quote").scrollIntoView();
+    });
+  });
+
+  document.getElementById("quoteform").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var text = "Hello, I'd like a price for the " + car.value;
+    if (from.value && to.value) text += " from " + from.value + " to " + to.value;
+    var where = document.getElementById("where").value.trim();
+    if (where) text += ", delivered to " + where;
+    text += ".";
+    var who = document.getElementById("who").value.trim();
+    if (who) text += " My name is " + who + ".";
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  });
+</script>
+</body>
+</html>
