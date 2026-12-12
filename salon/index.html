@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Corail, hair salon in Rose Hill</title>
+<meta name="description" content="Haircuts, colour and blow-dries upstairs on Royal Road, Rose Hill. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --wall: #ecc7c0;
+    --wall-light: #f7e7e3;
+    --wood: #4a3326;
+    --ink: #2b2220;
+    --grey: #6d6461;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: #fff;
+  }
+  a { color: var(--wood); }
+  img { display: block; max-width: 100%; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 18px 28px;
+  }
+  .name {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-size: 30px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  header nav a { margin-left: 22px; font-size: 15px; color: var(--ink); }
+
+  .opening {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    min-height: 560px;
+  }
+  .opening img { width: 100%; height: 100%; object-fit: cover; }
+  .opening .words {
+    background: var(--wall);
+    padding: 48px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 500;
+    font-size: 38px;
+    line-height: 1.15;
+    margin: 0 0 18px;
+  }
+  .book {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 11px 18px;
+    background: var(--wood);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 2px;
+    align-self: flex-start;
+  }
+  .book:hover { background: #2f2018; }
+  .small { font-size: 14px; color: var(--grey); }
+  figcaption { font-size: 13px; color: var(--grey); padding: 6px 28px 0; }
+
+  main section { padding: 56px 28px; max-width: 1080px; margin: 0 auto; }
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 500;
+    font-size: 30px;
+    margin: 0 0 6px;
+  }
+
+  .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 64px; margin-top: 26px; }
+  .prices h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; color: var(--wood); }
+  .prices table { width: 100%; border-collapse: collapse; }
+  .prices td { padding: 7px 0; border-bottom: 1px solid #eadcd8; vertical-align: top; }
+  .prices td:last-child { text-align: right; white-space: nowrap; padding-left: 16px; }
+
+  .visit {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 48px;
+    align-items: start;
+    background: var(--wall-light);
+    max-width: none !important;
+  }
+  .visit > div { max-width: 600px; }
+  .visit dl { margin: 14px 0 0; display: grid; grid-template-columns: 110px 1fr; row-gap: 4px; }
+  .visit dt { font-weight: 600; }
+  .visit dd { margin: 0; }
+  .visit p { margin: 0 0 14px; }
+
+  form { margin-top: 26px; max-width: 520px; }
+  label { display: block; font-size: 15px; margin: 12px 0 4px; }
+  input, select, textarea {
+    width: 100%;
+    font: inherit;
+    padding: 9px 10px;
+    border: 1px solid #c9b6b1;
+    border-radius: 0;
+    background: #fff;
+  }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  button {
+    margin-top: 16px;
+    font: inherit;
+    font-weight: 600;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 2px;
+    background: var(--wood);
+    color: #fff;
+    cursor: pointer;
+  }
+
+  footer { padding: 26px 28px 40px; font-size: 13px; color: var(--grey); border-top: 1px solid #eee; }
+
+  @media (max-width: 820px) {
+    header { padding: 14px 18px; }
+    header nav a { margin-left: 14px; }
+    .opening { grid-template-columns: 1fr; min-height: 0; }
+    .opening img { height: 340px; }
+    .opening .words { padding: 28px 20px 30px; }
+    h1 { font-size: 31px; }
+    figcaption { padding: 6px 18px 0; }
+    main section { padding: 40px 18px; }
+    .prices { grid-template-columns: 1fr; }
+    .visit { grid-template-columns: 1fr; gap: 24px; }
+    .visit img { max-height: 380px; width: 100%; object-fit: cover; }
+    .row { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="name" href="#">Maison Corail</a>
+  <nav>
+    <a href="#prices">Prices</a>
+    <a href="#visit">Find us</a>
+  </nav>
+</header>
+
+<figure style="margin:0">
+  <div class="opening">
+    <img src="https://images.unsplash.com/photo-1647462741268-e5724e5886c0?w=1200&h=900&fit=crop&q=80&auto=format" alt="A hairdresser cutting a client's wet hair">
+    <div class="words">
+      <h1>Haircuts, colour and blow-dries in Rose Hill since 2014.</h1>
+      <p>Nadia and her team work upstairs from the pharmacy on Royal Road. Walk-ins are fine on weekday mornings. For a Saturday, message us a day or two ahead.</p>
+      <a class="book" href="#book">Book on WhatsApp</a>
+    </div>
+  </div>
+  <figcaption>Nadia, on a Tuesday morning.</figcaption>
+</figure>
+
+<main>
+  <section id="prices">
+    <h2>Prices</h2>
+    <p class="small">Prices for colour depend on the length of your hair. We tell you the full price before we start.</p>
+    <div class="prices">
+      <div>
+        <h3>Cuts</h3>
+        <table>
+          <tr><td>Women's cut and blow-dry</td><td>Rs 900</td></tr>
+          <tr><td>Men's cut</td><td>Rs 400</td></tr>
+          <tr><td>Children under 12</td><td>Rs 300</td></tr>
+          <tr><td>Fringe trim</td><td>Rs 150</td></tr>
+        </table>
+        <h3>Styling</h3>
+        <table>
+          <tr><td>Blow-dry</td><td>Rs 600</td></tr>
+          <tr><td>Wedding updo</td><td>Rs 1,800</td></tr>
+          <tr><td>Bridal trial, the week before</td><td>Rs 1,200</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>Colour</h3>
+        <table>
+          <tr><td>Roots</td><td>Rs 1,500</td></tr>
+          <tr><td>Full colour</td><td>from Rs 2,200</td></tr>
+          <tr><td>Highlights</td><td>from Rs 2,800</td></tr>
+          <tr><td>Toner after highlights</td><td>Rs 700</td></tr>
+        </table>
+        <h3>Treatments</h3>
+        <table>
+          <tr><td>Keratin smoothing</td><td>from Rs 4,500</td></tr>
+          <tr><td>Deep conditioning</td><td>Rs 500</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <img src="https://images.unsplash.com/photo-1703792686756-c82bf734c89b?w=680&h=1000&fit=crop&q=80&auto=format" alt="Inside the salon: a styling chair in front of a mirror and a pink wall">
+    <div>
+      <h2>Find us</h2>
+      <p>First floor, Royal Road, Rose Hill, above the pharmacy and across from the bus station. The door is on the side street. There is parking behind the building after 4pm.</p>
+      <dl>
+        <dt>Tue to Fri</dt><dd>9am to 6pm</dd>
+        <dt>Saturday</dt><dd>8am to 5pm</dd>
+        <dt>Sunday</dt><dd>Mornings, by appointment</dd>
+        <dt>Monday</dt><dd>Closed</dd>
+      </dl>
+
+      <h2 id="book" style="margin-top:36px">Book a time</h2>
+      <p>Fill this in and it opens WhatsApp with your message ready. Nadia or Kevin will reply to confirm.</p>
+      <form id="booking">
+        <label for="service">What would you like?</label>
+        <select id="service">
+          <option>Women's cut and blow-dry</option>
+          <option>Men's cut</option>
+          <option>Children's cut</option>
+          <option>Colour</option>
+          <option>Blow-dry</option>
+          <option>Wedding or bridal</option>
+          <option>Something else</option>
+        </select>
+        <div class="row">
+          <div>
+            <label for="day">Day</label>
+            <input id="day" type="date">
+          </div>
+          <div>
+            <label for="when">Time of day</label>
+            <select id="when">
+              <option>Morning</option>
+              <option>Lunchtime</option>
+              <option>Afternoon</option>
+            </select>
+          </div>
+        </div>
+        <label for="who">Your name</label>
+        <input id="who" type="text" autocomplete="name">
+        <button type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  This is a sample site made by Senthil. Maison Corail, its team and its prices are made up.
+  Photos by Gabriela and Kawê Rodrigues on <a href="https://unsplash.com">Unsplash</a>.
+</footer>
+
+<script>
+  document.getElementById("booking").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var service = document.getElementById("service").value;
+    var day = document.getElementById("day").value;
+    var when = document.getElementById("when").value;
+    var who = document.getElementById("who").value.trim();
+    var text = "Hello Maison Corail, I'd like to book: " + service + ".";
+    if (day) {
+      var d = new Date(day + "T12:00:00");
+      text += " Day: " + d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + ", " + when.toLowerCase() + ".";
+    }
+    if (who) text += " My name is " + who + ".";
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  });
+</script>
+</body>
+</html>
