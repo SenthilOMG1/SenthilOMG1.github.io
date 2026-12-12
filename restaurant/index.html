@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakaz Ravi, Curepipe: farata, curries and takeaway</title>
+<meta name="description" content="Farata rolled to order and a different curry every day. Lunch and takeaway in Curepipe, Monday to Saturday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --board: #171717;
+    --chalk: #efe9dc;
+    --turmeric: #f0bd45;
+    --ink: #1b1b1b;
+    --brick: #8a3424;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Libre Franklin", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: #fff;
+  }
+  a { color: var(--brick); }
+  img { display: block; max-width: 100%; }
+
+  header { display: flex; justify-content: space-between; align-items: center; padding: 14px 26px; flex-wrap: wrap; gap: 6px 20px; }
+  .name { font-family: "Alfa Slab One", Georgia, serif; font-size: 34px; color: var(--brick); text-decoration: none; line-height: 1; }
+  header .addr { font-size: 15px; }
+  header .addr a { font-weight: 600; margin-left: 14px; white-space: nowrap; }
+
+  .counter { position: relative; }
+  .counter img { width: 100%; height: 520px; object-fit: cover; object-position: 60% 88%; }
+  .counter .box {
+    position: absolute;
+    left: 26px;
+    bottom: -40px;
+    max-width: 470px;
+    background: #fff;
+    padding: 22px 24px 20px;
+    border-top: 6px solid var(--turmeric);
+  }
+  h1 { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.15; margin: 0 0 10px; }
+  .box p { margin: 0; }
+
+  .story { max-width: 1060px; margin: 0 auto; padding: 78px 26px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+  .story p { margin: 0 0 12px; }
+  .story .side { font-size: 15px; background: #faf6ec; padding: 16px 18px; align-self: start; }
+  .story .side strong { display: block; margin-bottom: 4px; }
+  .story table { border-collapse: collapse; width: 100%; }
+  .story td { padding: 3px 0; vertical-align: top; }
+  .story td:first-child { width: 120px; font-weight: 600; }
+
+  .menu { background: var(--board); color: var(--chalk); padding: 54px 26px 60px; }
+  .menu > div { max-width: 1060px; margin: 0 auto; }
+  .menu h2 { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 36px; margin: 0; color: var(--turmeric); }
+  .menu .sub { margin: 4px 0 30px; color: #b8b2a6; font-size: 15px; }
+  .cols { columns: 2; column-gap: 60px; }
+  .group { break-inside: avoid; margin-bottom: 30px; }
+  .group h3 { font-size: 15px; font-weight: 600; color: #fff; border-bottom: 1px solid #444; padding-bottom: 6px; margin: 0 0 8px; }
+  .dish { display: flex; justify-content: space-between; gap: 18px; padding: 5px 0; }
+  .dish small { display: block; color: #a9a397; font-size: 14px; }
+  .dish .p { color: var(--turmeric); white-space: nowrap; font-weight: 600; }
+
+  .events { display: grid; grid-template-columns: 1.1fr 1fr; align-items: stretch; }
+  .events img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; }
+  .events .txt { padding: 48px 46px; max-width: 560px; }
+  h2.plain { font-family: "Alfa Slab One", Georgia, serif; font-weight: 400; font-size: 28px; margin: 0 0 12px; color: var(--brick); }
+
+  form { margin-top: 18px; }
+  label { display: block; font-size: 14px; font-weight: 600; margin: 10px 0 3px; }
+  input, select, textarea { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid #bbb; border-radius: 0; }
+  textarea { min-height: 80px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  button { margin-top: 14px; font: inherit; font-weight: 600; padding: 10px 18px; border: 0; background: var(--brick); color: #fff; cursor: pointer; }
+  button:hover { background: #6d281b; }
+
+  footer { padding: 22px 26px 36px; font-size: 13px; color: #666; }
+
+  @media (max-width: 840px) {
+    header { padding: 12px 16px; }
+    .name { font-size: 28px; }
+    header .addr a { margin: 0 0 0 8px; }
+    .counter img { height: 300px; }
+    .counter .box { position: static; max-width: none; border-top-width: 5px; padding: 18px 16px; }
+    h1 { font-size: 25px; }
+    .story { grid-template-columns: 1fr; gap: 20px; padding: 28px 16px 30px; }
+    .menu { padding: 40px 16px 44px; }
+    .cols { columns: 1; }
+    .events { grid-template-columns: 1fr; }
+    .events img { min-height: 0; height: 260px; }
+    .events .txt { padding: 30px 16px; }
+    .two { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="name" href="#">Lakaz Ravi</a>
+  <div class="addr">Royal Road, Curepipe, near the market <a href="#order">Order a takeaway</a></div>
+</header>
+
+<div class="counter">
+  <img src="https://images.unsplash.com/photo-1763952180273-2a28208d3ca9?w=1800&h=900&fit=crop&q=80&auto=format" alt="A cook turning a farata on a hot griddle">
+  <div class="box">
+    <h1>Farata rolled while you wait, and a different curry every day.</h1>
+    <p>Lunch and takeaway, Monday to Saturday, 10:30am to 3pm.</p>
+  </div>
+</div>
+
+<div class="story">
+  <div>
+    <p>Ravi has cooked in this kitchen since 2009, using his mother's recipes from Rivière du Rempart. The farata are rolled and cooked to order, so the queue at half past twelve is longer than it looks, but it moves.</p>
+    <p>Every morning we cook three curries, one of them vegetarian, and when they're gone they're gone. On Fridays there is always fish.</p>
+  </div>
+  <div class="side">
+    <strong>Opening times</strong>
+    <table>
+      <tr><td>Mon to Fri</td><td>10:30am to 3pm</td></tr>
+      <tr><td>Saturday</td><td>10am to 2pm</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <p style="margin:10px 0 0">Eight tables inside. Cash and Juice accepted.</p>
+  </div>
+</div>
+
+<div class="menu" id="menu">
+  <div>
+    <h2>The menu</h2>
+    <p class="sub">Every plate comes with chutney and pickles on the side.</p>
+    <div class="cols">
+      <div class="group">
+        <h3>Farata and roti</h3>
+        <div class="dish"><span>Farata with two curries</span><span class="p">Rs 120</span></div>
+        <div class="dish"><span>Farata with three curries</span><span class="p">Rs 150</span></div>
+        <div class="dish"><span>Dholl puri, two pieces<small>With rougaille, bredes and chutney</small></span><span class="p">Rs 60</span></div>
+        <div class="dish"><span>Plain farata</span><span class="p">Rs 35</span></div>
+      </div>
+      <div class="group">
+        <h3>Curries with rice</h3>
+        <div class="dish"><span>Chicken curry</span><span class="p">Rs 180</span></div>
+        <div class="dish"><span>Fish curry<small>Fridays</small></span><span class="p">Rs 210</span></div>
+        <div class="dish"><span>Seven-curry vegetarian plate</span><span class="p">Rs 160</span></div>
+        <div class="dish"><span>Mutton curry<small>Saturdays</small></span><span class="p">Rs 260</span></div>
+      </div>
+      <div class="group">
+        <h3>Snacks, to take away</h3>
+        <div class="dish"><span>Gato piment, bag of ten</span><span class="p">Rs 40</span></div>
+        <div class="dish"><span>Samoussa, vegetable or chicken</span><span class="p">Rs 10 each</span></div>
+        <div class="dish"><span>Bhaji, mixed</span><span class="p">Rs 50</span></div>
+      </div>
+      <div class="group">
+        <h3>Sweet things and drinks</h3>
+        <div class="dish"><span>Alouda</span><span class="p">Rs 60</span></div>
+        <div class="dish"><span>Napolitaine</span><span class="p">Rs 25</span></div>
+        <div class="dish"><span>Masala tea</span><span class="p">Rs 30</span></div>
+        <div class="dish"><span>Soft drinks</span><span class="p">Rs 35</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="events" id="order">
+  <img src="https://images.unsplash.com/photo-1794468507171-5b7f53879261?w=1200&h=900&fit=crop&q=80&auto=format" alt="A lunch thali on a wooden table, rice, dal, curries and a papad">
+  <div class="txt">
+    <h2 class="plain">Takeaway and big orders</h2>
+    <p>Tell us what you want and when you'll pass by, and it'll be packed and ready. For an office lunch or a family function of more than ten people, please write the day before.</p>
+    <form id="orderform">
+      <label for="what">What would you like?</label>
+      <textarea id="what" placeholder="For example: 4 farata with two curries, 10 gato piment"></textarea>
+      <div class="two">
+        <div>
+          <label for="day">Day</label>
+          <input id="day" type="date">
+        </div>
+        <div>
+          <label for="time">Pick up at</label>
+          <select id="time">
+            <option>11:00</option><option>11:30</option><option>12:00</option>
+            <option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option>
+          </select>
+        </div>
+      </div>
+      <label for="who">Your name</label>
+      <input id="who" type="text" autocomplete="name">
+      <button type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  This is a sample site made by Senthil. Lakaz Ravi, its menu and its prices are made up.
+  Photos by Zoshua Colah on <a href="https://unsplash.com">Unsplash</a>.
+</footer>
+
+<script>
+  document.getElementById("orderform").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var what = document.getElementById("what").value.trim();
+    var day = document.getElementById("day").value;
+    var time = document.getElementById("time").value;
+    var who = document.getElementById("who").value.trim();
+    var text = "Hello Lakaz Ravi, I'd like to order a takeaway";
+    if (what) text += ": " + what;
+    text += ".";
+    if (day) {
+      text += " Pick up " + new Date(day + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }) + " at " + time + ".";
+    } else {
+      text += " Pick up at " + time + ".";
+    }
+    if (who) text += " Name: " + who + ".";
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  });
+</script>
+</body>
+</html>
